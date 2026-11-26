@@ -1,0 +1,1 @@
+export const example={schema:'cratepath/1',root:'D:/Music',sourceFolder:'Playlists',outputFolder:'Lists/Travel',mode:'windows',eol:'LF',playlist:'#EXTM3U\n#EXTINF:180,Practice artist - Dawn\nD:\\Music\\Album A\\Dawn.mp3\n# a deliberate repeat\n../Album A/Dawn.mp3\n../Album B/Night.flac\n'};
