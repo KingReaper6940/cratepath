@@ -2,6 +2,8 @@
 
 **Move the collection. Keep the connections.**
 
+[Open Cratepath](https://cratepath.vercel.app)
+
 Cratepath rewrites local M3U playlist paths for a new playlist folder inside the same copied library tree. A per-line receipt shows every changed, unchanged or blocked entry before export.
 
 - Rebase absolute and relative references with an explicit original library root.
