@@ -1,0 +1,4 @@
+"line","status","source","output","duplicate_of_line","error"
+"3","rewritten","D:\Music\Album A\Dawn.mp3","../../Album A/Dawn.mp3","",""
+"5","rewritten","../Album A/Dawn.mp3","../../Album A/Dawn.mp3","3",""
+"6","rewritten","../Album B/Night.flac","../../Album B/Night.flac","",""

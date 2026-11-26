@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:180,Practice artist - Dawn
+D:\Music\Album A\Dawn.mp3
+# a deliberate repeat
+../Album A/Dawn.mp3
+../Album B/Night.flac

@@ -1,0 +1,85 @@
+{
+  "schema": "cratepath-receipt/1",
+  "scope": "Lexical relationships only. No filesystem, media or player verification.",
+  "project": {
+    "schema": "cratepath/1",
+    "root": "D:/Music",
+    "sourceFolder": "Playlists",
+    "outputFolder": "Lists/Travel",
+    "mode": "windows",
+    "eol": "LF",
+    "playlist": "#EXTM3U\n#EXTINF:180,Practice artist - Dawn\nD:\\Music\\Album A\\Dawn.mp3\n# a deliberate repeat\n../Album A/Dawn.mp3\n../Album B/Night.flac\n"
+  },
+  "hadBOM": false,
+  "rows": [
+    {
+      "line": 1,
+      "kind": "comment",
+      "raw": "#EXTM3U",
+      "output": "#EXTM3U",
+      "status": "preserved"
+    },
+    {
+      "line": 2,
+      "kind": "comment",
+      "raw": "#EXTINF:180,Practice artist - Dawn",
+      "output": "#EXTINF:180,Practice artist - Dawn",
+      "status": "preserved"
+    },
+    {
+      "line": 3,
+      "kind": "entry",
+      "raw": "D:\\Music\\Album A\\Dawn.mp3",
+      "target": [
+        "Album A",
+        "Dawn.mp3"
+      ],
+      "output": "../../Album A/Dawn.mp3",
+      "status": "rewritten",
+      "duplicateOf": null
+    },
+    {
+      "line": 4,
+      "kind": "comment",
+      "raw": "# a deliberate repeat",
+      "output": "# a deliberate repeat",
+      "status": "preserved"
+    },
+    {
+      "line": 5,
+      "kind": "entry",
+      "raw": "../Album A/Dawn.mp3",
+      "target": [
+        "Album A",
+        "Dawn.mp3"
+      ],
+      "output": "../../Album A/Dawn.mp3",
+      "status": "rewritten",
+      "duplicateOf": 3
+    },
+    {
+      "line": 6,
+      "kind": "entry",
+      "raw": "../Album B/Night.flac",
+      "target": [
+        "Album B",
+        "Night.flac"
+      ],
+      "output": "../../Album B/Night.flac",
+      "status": "rewritten",
+      "duplicateOf": null
+    },
+    {
+      "line": 7,
+      "kind": "blank",
+      "raw": "",
+      "output": "",
+      "status": "preserved"
+    }
+  ],
+  "blocked": 0,
+  "entries": 3,
+  "changed": 3,
+  "duplicates": 1,
+  "output": "#EXTM3U\n#EXTINF:180,Practice artist - Dawn\n../../Album A/Dawn.mp3\n# a deliberate repeat\n../../Album A/Dawn.mp3\n../../Album B/Night.flac\n"
+}
